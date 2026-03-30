@@ -1,0 +1,129 @@
+:root {
+    --bg-color: #ffffff; /* Initial color */
+    --text-color: #333;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: 'Inter', sans-serif;
+    line-height: 1.6;
+    background-color: var(--bg-color);
+    color: var(--text-color);
+    transition: background-color 0.8s ease-in-out; /* Smooth fade effect */
+}
+
+/* Navbar */
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 1.5rem 10%;
+    position: fixed;
+    width: 100%;
+    color: white;
+    background-color: black;
+    top: 0;
+    z-index: 1000;
+    transition: all 0.3s ease;
+}
+
+.navbar.scrolled {
+    background: rgba(255, 255, 255, 0.9);
+    backdrop-filter: blur(10px);
+    padding: 1rem 10%;
+    box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+}
+
+.nav-links {
+    display: flex;
+    list-style: none;
+    gap: 30px;
+}
+
+.nav-links a {
+    text-decoration: none;
+    color: inherit;
+    font-weight: 600;
+}
+
+/* Sections */
+.scroll-section {
+    height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    padding: 0 10%;
+}
+#about {
+    text-align: left;
+    background-color: white;
+}
+#contact{
+    background-color: lightpink;
+}
+#features {
+    background-color: lightgoldenrodyellow;
+}
+#home {
+    background-color: lightblue;
+}
+#about h2{
+    text-align: center;
+}
+.logo{
+    text-shadow: #fff;
+}
+
+
+.container h1 { font-size: 3.5rem; margin-bottom: 1rem; }
+.container h2 { font-size: 2.5rem; margin-bottom: 1.5rem; }
+
+/* Grid for Features */
+.grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 20px;
+    width: 100%;
+}
+
+
+.card {
+    background: rgba(255, 255, 255, 0.5);
+    padding: 2rem;
+    border-radius: 12px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.05);
+    background-color: lightcyan;
+}
+
+/* Buttons */
+.btn-main {
+    display: inline-block;
+    padding: 12px 35px;
+    background: blue;
+    color: #fff;
+    text-decoration: none;
+    border-radius: 30px;
+    margin-top: 20px;
+}
+
+/* Mobile Responsive */
+@media (max-width: 768px) {
+    .nav-links { display: none; }
+    .container h1 { font-size: 2.5rem; }
+}
+
+footer{
+    background-color: black;
+    text-align: center;
+    color : white;
+}
